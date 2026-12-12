@@ -570,7 +570,7 @@ public class GlobalConfiguration extends Part {
     public boolean displayWorldLoadScreenForCrossRegionTransfers = true;
     public boolean allowUnsafeEndPortalTeleportation = false;
 
-    public boolean cacheMinecraft2BukkitEntityTypeConversion = false;
+    public boolean cacheMinecraft2BukkitEntityTypeConversion = true;
     public boolean tileEntitySnapshotCreation = false;
 
     public PurpurContainers purpurContainers = new PurpurContainers();
